@@ -1,0 +1,8 @@
+# Copiar este archivo como terraform.tfvars (que ya está en .gitignore)
+# y completar con tus valores reales.
+
+project_id   = "local-snow-504721-k6" # tu Project ID real de GCP
+region       = "us-central1"
+name_prefix  = "devops-challenge"
+github_owner = "willy9461"
+github_repo  = "devops-front"

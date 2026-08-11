@@ -1,0 +1,15 @@
+# Credenciales - NUNCA subir
+*.json
+gcp-credentials.json
+terraform.tfvars
+
+# Terraform
+.terraform/
+.terraform.lock.hcl
+*.tfstate
+*.tfstate.*
+crash.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
